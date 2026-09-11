@@ -20,3 +20,4 @@ Queries live as plain `.sql` files with a bit of metadata in SQL comments — no
 - [Setup](Setup) — installing prerequisites, configuring the connection string, setting up the query data folder, and running the app.
 - [Writing SQL Queries](Writing-SQL-Queries) — the `.sql` file format, filter syntax, and extensive examples.
 - [Hosting on IIS](Hosting-on-IIS) — publishing and deploying both the backend and frontend to IIS.
+- [Aspire and Azure Container Apps](Aspire-and-Azure-Container-Apps) — what .NET Aspire is, and what using it for local orchestration or Azure deployment would involve.
