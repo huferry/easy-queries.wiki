@@ -19,3 +19,4 @@ Queries live as plain `.sql` files with a bit of metadata in SQL comments — no
 
 - [Setup](Setup) — installing prerequisites, configuring the connection string, setting up the query data folder, and running the app.
 - [Writing SQL Queries](Writing-SQL-Queries) — the `.sql` file format, filter syntax, and extensive examples.
+- [Hosting on IIS](Hosting-on-IIS) — publishing and deploying both the backend and frontend to IIS.
